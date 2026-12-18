@@ -1,0 +1,10 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+# Se copia desde ../index.html en cada compilación
+app/src/main/assets/index.html
