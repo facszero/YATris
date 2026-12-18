@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#060818">
 <title>YATris</title>
+<meta name="author" content="Fernando Cañete">
 <meta name="claude:search" content="YATris (Yet Another Tetris) es un juego de bloques que caen al estilo Tetris clásico, sin anuncios y en un solo archivo liviano. Tiene tres modos: Maratón, Contrarreloj (máximo de líneas en 2, 3 o 5 minutos) y VS contra la máquina, donde las líneas que borra uno le suben al otro. Se juega en el celular con botones y gestos o en la computadora con el teclado, con estética neón synthwave, piezas biseladas y efectos de sonido opcionales.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%23a64cf6' d='M0 5h30v10H20v10H10V15H0z'/%3E%3C/svg%3E">
 <style>
@@ -137,6 +138,8 @@ body.vs .rail{display:none}
 .help{margin-top:16px;font-size:12px;line-height:1.5;font-weight:500;color:#9fa6d8}
 .help .kb{display:none;margin-top:4px}
 @media (hover:hover) and (pointer:fine){.help .kb{display:block}}
+.by{margin-top:14px;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6f76a8}
+@media (max-height:800px){#logo{font-size:clamp(36px,11vw,52px)}.sub{margin-top:6px}.modes{gap:9px;margin-top:14px}.mode{padding:8px 14px}.seg{margin-top:5px}.seg button{height:36px}.help{margin-top:10px}.by{margin-top:8px}}
 #msgT{font-size:clamp(30px,9.5vw,44px);font-weight:900;line-height:1.05;background:linear-gradient(90deg,#5ff5ff,#9b8bff 55%,#d18bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(120,140,255,.65))}
 #msgB{margin-top:12px;font-size:14px;color:#c9cdf5}
 #msgB:empty{display:none}
@@ -168,6 +171,7 @@ body.vs .rail{display:none}
         <p>Sonido: botón del parlante, arriba a la derecha</p>
         <p class="kb">Teclado: ← → mover · ↑ o X rotar · Z rotar al revés · ↓ bajar · Espacio soltar · P pausa · M sonido</p>
       </div>
+      <p class="by">© 2026 Fernando Cañete</p>
     </div>
     <div id="msg" hidden>
       <h2 id="msgT"></h2>
